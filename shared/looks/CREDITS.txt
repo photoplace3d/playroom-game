@@ -1,0 +1,7 @@
+Materials of the "New look" tool. All sources are CC0 1.0 (public domain); resized and colour graded.
+
+Poly Haven (polyhaven.com):  wood_floor, walnut_veneer_02, laminate_floor_02, oak_veneer_01, herringbone_parquet, rosewood_veneer1
+ambientCG (ambientcg.com):   Marble012, Marble016, Terrazzo009, Concrete034, Metal009, Carpet013, Carpet015, Grass001
+
+checker = Marble012 + Marble016. flowers, carpet_grey, carpet_red = Carpet013, recoloured. paint = structure of Concrete034.
+<name>.webp is the material (1024 px), <name>_s.webp the small picture on its button.

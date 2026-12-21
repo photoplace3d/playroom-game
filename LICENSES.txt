@@ -1,0 +1,51 @@
+PhotoPlace Playroom: what others have made, and under which licence it is used here
+
+ROOMS
+The Lobby         "seating_area" from the Eyeful Tower data set. Copyright (c) Meta Platforms, Inc. and affiliates. MIT License, full text below.
+                  https://github.com/facebookresearch/EyefulTower
+                  Changed: made smaller, light computed for every lamp, loose things cut out and completed with SAM 3D Objects.
+The Kitchen       "Country Kitchen" by Jay-Artist, prepared by Benedikt Bitterli. CC BY 3.0
+The Living Room   "The Grey & White Room" by Wig42, prepared by Benedikt Bitterli. CC BY 3.0
+                  https://benedikt-bitterli.me/resources/   https://creativecommons.org/licenses/by/3.0/
+                  Changed: made smaller, light computed for every lamp, loose things separated.
+
+THINGS
+Furniture         Amazon Berkeley Objects, (c) Amazon.com. CC BY-NC 4.0: not for commercial use.
+                  https://amazon-berkeley-objects.s3.amazonaws.com/index.html   https://creativecommons.org/licenses/by-nc/4.0/
+                  Changed: made smaller.
+Eagle             "animated EAGLE" by Asim3d. CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+                  https://sketchfab.com/3d-models/animated-eagle-8fb150270adb45aa9653e857f3fa351b
+                  Changed: new skeleton and movements, refined shape and materials, made smaller.
+Robot             "RobotExpressive" by Tomas Laulhe, changes by Don McCurdy. CC0 1.0
+People            Microsoft Rocketbox. MIT License: models/PEOPLE_LICENSE.txt
+Floors, walls     Poly Haven and ambientCG. CC0 1.0: shared/looks/CREDITS.txt
+
+SOFTWARE AND FONTS
+three.js          MIT License: vendor/three/LICENSE
+Rapier            Apache License 2.0: vendor/rapier/LICENSE
+Unbounded, Onest  SIL Open Font License 1.1: fonts/unbounded-LICENSE.txt, fonts/onest-LICENSE.txt
+
+----------------------------------------------------------------------------------------------------------------------
+Eyeful Tower data set
+
+MIT License
+
+Copyright (c) Meta Platforms, Inc. and affiliates.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

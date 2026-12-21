@@ -1,0 +1,1 @@
+function c(s,r=[]){const a=new Set;s?.traverse(e=>{e.geometry&&!e.geometry.userData?.cached&&a.add(e.geometry);for(const t of[e.material].flat())if(!(!t||r.includes(t))&&(a.add(t),!t.userData?.cached))for(const o of Object.values(t))o?.isTexture&&!r.includes(o)&&a.add(o)});for(const e of a)e.dispose()}export{c as free};
