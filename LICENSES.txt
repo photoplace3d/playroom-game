@@ -17,6 +17,8 @@ Eagle             "animated EAGLE" by Asim3d. CC BY 4.0   https://creativecommon
                   https://sketchfab.com/3d-models/animated-eagle-8fb150270adb45aa9653e857f3fa351b
                   Changed: new skeleton and movements, refined shape and materials, made smaller.
 Robot             "RobotExpressive" by Tomas Laulhe, changes by Don McCurdy. CC0 1.0
+Rat, frog,        By Quaternius. CC0 1.0   https://quaternius.com   https://poly.pizza/u/Quaternius
+chicken           https://poly.pizza/m/iltq5bVNaV   https://poly.pizza/m/9Z2V8fpazF   https://poly.pizza/m/ineV9pU5VL
 People            Microsoft Rocketbox. MIT License: models/PEOPLE_LICENSE.txt
 Floors, walls     Poly Haven and ambientCG. CC0 1.0: shared/looks/CREDITS.txt
 
