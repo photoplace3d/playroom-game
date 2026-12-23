@@ -19,6 +19,11 @@ Eagle             "animated EAGLE" by Asim3d. CC BY 4.0   https://creativecommon
 Robot             "RobotExpressive" by Tomas Laulhe, changes by Don McCurdy. CC0 1.0
 Rat, frog,        By Quaternius. CC0 1.0   https://quaternius.com   https://poly.pizza/u/Quaternius
 chicken           https://poly.pizza/m/iltq5bVNaV   https://poly.pizza/m/9Z2V8fpazF   https://poly.pizza/m/ineV9pU5VL
+Racing car        "Car Concept" by Eric Chadwick, Darmstadt Graphics Group GmbH (2024). CC BY 4.0   https://creativecommons.org/licenses/by/4.0/
+                  https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+                  After "Free Concept Car 004" by Unity Fan (public domain, CC0).
+                  Changed: the Khronos and 3D Commerce logos taken off (they are not covered by the licence), the engine removed,
+                  plain glass, one paint, simplified and made smaller; paint and stickers are chosen in the game.
 People            Microsoft Rocketbox. MIT License: models/PEOPLE_LICENSE.txt
 Floors, walls     Poly Haven and ambientCG. CC0 1.0: shared/looks/CREDITS.txt
 
