@@ -31,6 +31,11 @@ Racing car        "Car Concept" by Eric Chadwick, Darmstadt Graphics Group GmbH 
                   plain glass, one paint, simplified and made smaller; paint and stickers are chosen in the game.
 People            Microsoft Rocketbox. MIT License: models/PEOPLE_LICENSE.txt
 Floors, walls     Poly Haven and ambientCG. CC0 1.0: shared/looks/CREDITS.txt
+Sounds of things  "50 RPG sound effects" by Kenney Vleugels (www.kenney.nl); "100 CC0 metal and wood SFX", "75 CC0 breaking / falling / hit sfx",
+                  "100 CC0 SFX" and "100 CC0 SFX #2" by rubberduck. CC0 1.0   https://opengameart.org
+Ball in the net   Two recordings by Luisa_Sanchez, CC0 1.0   https://freesound.org/people/Luisa_Sanchez/sounds/813410/
+                  https://freesound.org/people/Luisa_Sanchez/sounds/816989/   and "Rope", CC0   https://bigsoundbank.com/rope-s3417.html
+                  Changed (both): 69 sounds cut out, made equally loud, put into one file (sounds/things.mp3). The other sounds are made by the game.
 
 SOFTWARE AND FONTS
 three.js          MIT License: vendor/three/LICENSE
