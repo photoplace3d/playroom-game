@@ -8,6 +8,11 @@ The Kitchen       "Country Kitchen" by Jay-Artist, prepared by Benedikt Bitterli
 The Living Room   "The Grey & White Room" by Wig42, prepared by Benedikt Bitterli. CC BY 3.0
                   https://benedikt-bitterli.me/resources/   https://creativecommons.org/licenses/by/3.0/
                   Changed: made smaller, light computed for every lamp, loose things separated.
+The Garden        "garden" and "bicycle" from the Mip-NeRF 360 data set: Jonathan T. Barron, Ben Mildenhall, Dor Verbin,
+The Park          Pratul P. Srinivasan and Peter Hedman, "Mip-NeRF 360: Unbounded Anti-Aliased Neural Radiance Fields", CVPR 2022.
+                  https://jonbarron.info/mipnerf360/   The data set's page states no licence.
+                  Changed: the shape fitted to the photos with TopoSurfel (SIGGRAPH Asia 2026) and made smaller, colours from the
+                  photos, a clear sky in place of the white clouds, sun and moon computed, loose things cut out.
 
 THINGS
 Furniture         Amazon Berkeley Objects, (c) Amazon.com. CC BY-NC 4.0: not for commercial use.
