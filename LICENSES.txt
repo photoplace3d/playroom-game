@@ -35,7 +35,7 @@ Sounds of things  "50 RPG sound effects" by Kenney Vleugels (www.kenney.nl); "10
                   "100 CC0 SFX" and "100 CC0 SFX #2" by rubberduck. CC0 1.0   https://opengameart.org
 Ball in the net   Two recordings by Luisa_Sanchez, CC0 1.0   https://freesound.org/people/Luisa_Sanchez/sounds/813410/
                   https://freesound.org/people/Luisa_Sanchez/sounds/816989/   and "Rope", CC0   https://bigsoundbank.com/rope-s3417.html
-                  Changed (both): 69 sounds cut out, made equally loud, put into one file (sounds/things.mp3). The other sounds are made by the game.
+                  Changed (both): 69 sounds cut out, made equally loud, put into one file (sounds/things.mp3). The engine recording is credited below. Other effects are made by the game.
 
 SOFTWARE AND FONTS
 three.js          MIT License: vendor/three/LICENSE
@@ -66,3 +66,19 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+sounds/engine.wav — EvanBoyerman, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Car Ignition Starting with Idle and Stop (Engine and Exhaust Mix)
+https://freesound.org/people/EvanBoyerman/sounds/756000/
+Car Accelerating Slowly and Decelerating 1 (Engine and Exhaust Mix)
+https://freesound.org/people/EvanBoyerman/sounds/755996/
+Car Accelerating Slowly and Decelerating 2 (Engine and Exhaust Mix)
+https://freesound.org/people/EvanBoyerman/sounds/755997/
+Three excerpts (idle, under load, overrun) converted to mono, filtered, pitch-stabilized,
+level matched and crossfaded for looping at 24 kHz.
+
+Poly Haven models — CC0 (https://polyhaven.com/license).
+models/football.glb — Football by Amal Kumar, https://polyhaven.com/a/football
+Inflated ball only. Centered for rotation, marked dark pentagons and resized material maps.
+models/tool_cart.glb — Tool Cart by Savva Zakharov, https://polyhaven.com/a/tool_cart
+Grounded at the wheels. Simplified geometry and resized material maps.
