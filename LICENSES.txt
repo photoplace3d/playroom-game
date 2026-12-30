@@ -82,3 +82,21 @@ models/football.glb — Football by Amal Kumar, https://polyhaven.com/a/football
 Inflated ball only. Centered for rotation, marked dark pentagons and resized material maps.
 models/tool_cart.glb — Tool Cart by Savva Zakharov, https://polyhaven.com/a/tool_cart
 Grounded at the wheels. Simplified geometry and resized material maps.
+
+SPORTS AUDIO
+sounds/stands.mp3 uses edited CC0 field recordings from Freesound:
+  "football crowd 2.WAV" by OleSouWester, ambience and applause
+  https://freesound.org/people/OleSouWester/sounds/437676/
+  "goalloop.wav" by huubjeroen, goal roar
+  https://freesound.org/people/huubjeroen/sounds/113698/
+  "small crowd gasp shock surprise" by HowardV
+  https://freesound.org/people/HowardV/sounds/264376/
+  "SOUND EFFECT FOOTBALL GAME.wav" by cpark12, stadium cheers
+  https://freesound.org/people/cpark12/sounds/648448/
+  https://creativecommons.org/publicdomain/zero/1.0/
+The driver chants layer pitch and timing variations of original shouts
+rendered locally with VoxCPM2 using a synthetic game voice.
+The commentary in sounds/race.mp3 and sounds/football.mp3 uses original
+lines rendered locally with the Kokoro v1.0 British George voice (bm_george).
+The Grand Prix engineer in sounds/radio.mp3 uses original dialogue and the
+Kokoro v1.0 British Lewis voice (bm_lewis), processed for a radio sound.
