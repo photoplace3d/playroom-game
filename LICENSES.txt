@@ -35,7 +35,16 @@ Sounds of things  "50 RPG sound effects" by Kenney Vleugels (www.kenney.nl); "10
                   "100 CC0 SFX" and "100 CC0 SFX #2" by rubberduck. CC0 1.0   https://opengameart.org
 Ball in the net   Two recordings by Luisa_Sanchez, CC0 1.0   https://freesound.org/people/Luisa_Sanchez/sounds/813410/
                   https://freesound.org/people/Luisa_Sanchez/sounds/816989/   and "Rope", CC0   https://bigsoundbank.com/rope-s3417.html
-                  Changed (both): 69 sounds cut out, made equally loud, put into one file (sounds/things.mp3). The engine recording is credited below. Other effects are made by the game.
+Football          Freesound recordings, all CC0 1.0
+                  Ball Catching by TOMRORYPARSONS https://freesound.org/people/TOMRORYPARSONS/sounds/425254/
+                  Soccer ball bouncing on the ground by 1skyland https://freesound.org/people/1skyland/sounds/543179/
+                  Soccer Ball Kick Dribble in Grass by amsaenz03 https://freesound.org/people/amsaenz03/sounds/788268/
+                  Soccer Ball Bouncing and Rolling on Ground by jpkweli https://freesound.org/people/jpkweli/sounds/154786/
+Pottery           Freesound recordings, all CC0 1.0
+                  Ceramic Mug Cup by Jamitch2 https://freesound.org/people/Jamitch2/sounds/344704/
+                  Ceramic cup shatters on tile floor by geraldfiebig https://freesound.org/people/geraldfiebig/sounds/524999/
+                  Breaking mug 2 by anna_bliss https://freesound.org/people/anna_bliss/sounds/810039/
+                  These packs and recordings were trimmed and level matched into sounds/things.mp3 (87 clips).
 
 SOFTWARE AND FONTS
 three.js          MIT License: vendor/three/LICENSE
