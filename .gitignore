@@ -221,3 +221,16 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local test files and render outputs
+.DS_Store
+.tmp/
+.envs/
+.cache/
+slurm_logs/
+checkpoints/
+runs/
+data/
+renders/
+todo.md
+task_plan.md

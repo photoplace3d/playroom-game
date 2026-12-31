@@ -97,6 +97,7 @@ sounds/stands.mp3 uses edited CC0 field recordings from Freesound:
 The driver chants layer pitch and timing variations of original shouts
 rendered locally with VoxCPM2 using a synthetic game voice.
 The commentary in sounds/race.mp3 and sounds/football.mp3 uses original
-lines rendered locally with the Kokoro v1.0 British George voice (bm_george).
+lines rendered locally with Kokoro v1.0 British George (bm_george)
+and VoxCPM2 using that same synthetic voice as its reference.
 The Grand Prix engineer in sounds/radio.mp3 uses original dialogue and the
 Kokoro v1.0 British Lewis voice (bm_lewis), processed for a radio sound.
